@@ -7,3 +7,8 @@
 #### staging branch 개설 이유
 * 빠른 배포 주기를 가진 프로젝트 특성상 Staging 환경에서의 안정성 검증이 중요
 * 개발 브랜치와 분리된 Staging Test Branch를 운영하여 배포 전 통합 테스트 및 QA를 수행
+
+---
+
+* main 브랜치와 staging 브랜치는 원본 저장소에서 관리한다.
+* feature 브랜치는 개인 Fork 저장소에서 작업한 후, 원본 저장소에 PR을 생성하여 병합한다.
