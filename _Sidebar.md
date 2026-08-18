@@ -2,7 +2,7 @@
 
 ## 🧑‍🤝‍🧑 팀 문화
 
-- 🤝 [Ground Rule]()
+- 🤝 [Ground Rule](https://github.com/Wannabe-Ketchup/development/wiki/Ground-Rule)
 - 🔒 [Commit Convention](https://github.com/Wannabe-Ketchup/development/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - 🌳 [Git Branch 전략](https://github.com/Wannabe-Ketchup/development/wiki/Branch-%EA%B4%80%EB%A6%AC-%EC%A0%84%EB%9E%B5)
 
