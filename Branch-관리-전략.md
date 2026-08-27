@@ -11,4 +11,6 @@
 ---
 
 * main 브랜치와 staging 브랜치는 원본 저장소에서 관리한다.
-* feature 브랜치는 개인 Fork 저장소에서 작업한 후, 원본 저장소에 PR을 생성하여 병합한다.
+* feature 브랜치는 개인 Fork 저장소에서 작업한 후, 원장본 저장소에 PR을 생성하여 병합한다.
+* feature에서 staging으로 merge할 때에는 squash merge한다
+* staging에서 main으로 merge할 때에는 3-way merge한다 
